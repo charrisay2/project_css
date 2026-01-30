@@ -1,0 +1,145 @@
+
+/* Typography CSS */
+body {
+  font-family: "Inter", Arial, Helvetica, sans-serif;
+  font-size: 2rem;
+  color: var(--color-accent);
+  line-height: 1.5;
+  background-color: black;
+}
+:root {
+  --primary-color: #2584ff;
+  --secondary-color: #777777;
+  --color-accent: #f34040;
+  --background-color: #f5f5f5;
+}
+/* 10 *100 /16  = 62.5% */
+/* 62.5% cua 16px = 10px */
+
+html {
+  font-size: 62.5%;
+}
+h1,
+h2,
+h3 {
+  color: var(--primary-color);
+}
+h1 {
+  font-size: 7rem;
+}
+h2 {
+  font-size: 4rem;
+}
+h3 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+p {
+  margin-top: 0;
+}
+@media screen and (max-width: 1024px) {
+  body {
+    font-size: 1.8rem;
+  }
+  h1 {
+    font-size: 8rem;
+  }
+  h2 {
+    font-size: 4rem;
+  }
+  h3 {
+    font-size: 2rem;
+  }
+}
+.logo img{
+    width: 150px;
+    height: 100px;
+}
+.containner{
+    background-color: black;
+}
+
+/*.link-arrow{
+    color: var(--secondary-color);
+    text-transform: uppercase;
+    font-size: 2rem;
+    font-weight: bold;
+    position: relative;
+
+}
+.link-arrow::after{
+    content: '→';
+    margin-left: 5px;
+  
+}
+.link-arrow:hover::after{
+    color: var(--primary-color);
+    margin-left: 20px;
+    transition: margin 0.3s ease-in-out ;
+}
+a{
+    text-decoration: none;
+}
+@media screen and (max-width: 1024px) {
+    .link-arrow{
+
+    font-size: 1.5rem;
+
+
+}
+}
+/* Badge component styles */
+/*.badge {
+    padding: 0.5rem 2rem;
+    border-radius: 20px;
+    font-size: 2rem;
+    font-weight: 600;
+    white-space: normal;
+}
+.badge--primary{
+    background-color: var(--primary-color);
+        color: white;
+}
+.badge--secondary{
+    background-color: var(--secondary-color);
+        color: white;
+}
+.badge--small{
+    font-size: 1.5rem;
+}
+
+@media screen and (max-width: 1024px) {
+    .badge {
+        font-size: 1.1rem;
+    }
+}
+
+/* block sk */
+/*.block--heading {
+    font-size: 7rem;
+    color: white;
+}
+.hero--tagline {
+    font-size: 2rem;
+    color: var(--color-accent);
+    letter-spacing: 1px;
+    margin-top: 2rem;
+    margin-bottom: 6rem;
+}
+.btn {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 1rem 2rem;
+    border-radius: 5px;
+    text-decoration: none;
+}
+.hero--image {
+    width: 550px;
+}
+.container {
+    background-color: black;
+    clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+}
+.hero{
+  
+}*/
